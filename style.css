@@ -371,6 +371,23 @@ code { color: var(--text); }
 .tl-company { font-size: 14px; color: var(--text-dim); display: block; margin-bottom: 10px; }
 .tl-content p { font-size: 14px; color: var(--text-dim); line-height: 1.7; }
 
+.tl-roles { list-style: none; margin: 16px 0 0; padding: 0; }
+.tl-role { position: relative; padding: 0 0 24px 24px; }
+.tl-role:last-child { padding-bottom: 0; }
+.tl-role::before {
+  content: ''; position: absolute; left: 0; top: 5px;
+  width: 9px; height: 9px; border-radius: 50%;
+  background: var(--text-dim);
+}
+.tl-role:not(:last-child)::after {
+  content: ''; position: absolute; left: 4px; top: 20px; bottom: 1px;
+  width: 1px; background: var(--border);
+}
+.tl-role h5 {
+  font-family: var(--mono); font-size: 15px; font-weight: 600;
+  color: var(--text-bright); margin-bottom: 6px;
+}
+
 /* ─── CONTACT ─── */
 .contact { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
 .contact__text p { font-size: 16px; color: var(--text-dim); margin-bottom: 28px; line-height: 1.8; }
