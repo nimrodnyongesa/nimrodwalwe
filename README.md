@@ -81,7 +81,7 @@ portfolio-v2/
 | **Hero** | Typing animation, bio, social links, interactive dot-grid canvas |
 | **About** | Bio + terminal widget rendering `cat about.json` with syntax highlighting |
 | **Skills** | 6 category cards matching GitHub README layout — AI, Backend, Frontend, DevOps, Data, Systems |
-| **Projects** | Featured spotlight (Computer Deconstructed) + project card grid |
+| **Projects** | Featured spotlight (Replay) + project card grid |
 | **Experience** | Timeline with 4 roles + education |
 | **Contact** | Email CTA, contact info, social links |
 
