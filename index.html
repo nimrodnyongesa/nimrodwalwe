@@ -245,13 +245,16 @@
 
       <!-- Featured: Replay -->
       <div class="project-featured slide-in">
-        <div class="project-featured__img">
-          <div class="project-featured__placeholder">
-            <svg viewBox="0 0 80 50" fill="none" stroke="currentColor" stroke-width=".7" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M13 5h36a3 3 0 013 3v16a3 3 0 01-3 3H24l-7 6v-6h-4a3 3 0 01-3-3V8a3 3 0 013-3z"/>
-              <path d="M57 18h10a3 3 0 013 3v16a3 3 0 01-3 3h-4v6l-7-6H36a3 3 0 01-3-3v-5"/>
-              <path d="M19 14v4M24 11v10M29 13v6M34 10v12M39 13v6M44 15v2" stroke-width="1.2"/>
-            </svg>
+        <div class="project-featured__img" style="--glow:#0a84ff">
+          <div class="preview">
+            <div class="preview__window">
+              <div class="preview__bar">
+                <span class="dot dot--red"></span><span class="dot dot--yellow"></span><span class="dot dot--green"></span>
+                <span class="preview__url">replayhq.com</span>
+                <button type="button" class="preview__toggle" aria-label="Play Replay preview"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="icon-pause" d="M7 5h3v14H7zM14 5h3v14h-3z"/><path class="icon-play" d="M8 5l11 7-11 7z"/></svg></button>
+              </div>
+              <video class="preview__video" muted loop playsinline preload="none" width="1280" height="800" poster="assets/previews/replay.webp" src="assets/previews/replay.mp4" aria-label="Silent screen recording of the Replay website"></video>
+            </div>
           </div>
         </div>
         <div class="project-featured__info">
@@ -271,96 +274,136 @@
 
       <!-- Other Projects Grid -->
       <div class="projects-grid">
-        <div class="project-card slide-in">
-          <div class="project-card__head">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="folder-icon"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"/></svg>
-            <a href="https://kuuka.v2.dyfuso.com/" target="_blank" rel="noopener" class="external-link" aria-label="Visit">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
-            </a>
+        <div class="project-card slide-in" style="--glow:#ff6a13">
+          <div class="preview">
+            <div class="preview__window">
+              <div class="preview__bar">
+                <span class="dot dot--red"></span><span class="dot dot--yellow"></span><span class="dot dot--green"></span>
+                <span class="preview__url">kuuka.v2.dyfuso.com</span>
+                <button type="button" class="preview__toggle" aria-label="Play Kuuka Portal preview"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="icon-pause" d="M7 5h3v14H7zM14 5h3v14h-3z"/><path class="icon-play" d="M8 5l11 7-11 7z"/></svg></button>
+                <a href="https://kuuka.v2.dyfuso.com/" target="_blank" rel="noopener" class="external-link" aria-label="Visit Kuuka Portal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg></a>
+              </div>
+              <video class="preview__video" muted loop playsinline preload="none" width="960" height="600" poster="assets/previews/kuuka.webp" src="assets/previews/kuuka.mp4" aria-label="Silent screen recording of the Kuuka Portal website"></video>
+            </div>
           </div>
           <h4>Kuuka Portal &mdash; Enterprise AI</h4>
           <p>Multi-tenant enterprise portal with AI gateway, async Celery orchestration, and Nuxt.js frontend.</p>
           <div class="tags"><span>Nuxt.js</span><span>Django</span><span>AI Gateway</span><span>Microservices</span></div>
         </div>
 
-        <div class="project-card slide-in">
-          <div class="project-card__head">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="folder-icon"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"/></svg>
-            <a href="https://scriptovate.com/" target="_blank" rel="noopener" class="external-link" aria-label="Visit">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
-            </a>
+        <div class="project-card slide-in" style="--glow:#7c5cff">
+          <div class="preview">
+            <div class="preview__window">
+              <div class="preview__bar">
+                <span class="dot dot--red"></span><span class="dot dot--yellow"></span><span class="dot dot--green"></span>
+                <span class="preview__url">scriptovate.com</span>
+                <button type="button" class="preview__toggle" aria-label="Play Scriptovate preview"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="icon-pause" d="M7 5h3v14H7zM14 5h3v14h-3z"/><path class="icon-play" d="M8 5l11 7-11 7z"/></svg></button>
+                <a href="https://scriptovate.com/" target="_blank" rel="noopener" class="external-link" aria-label="Visit Scriptovate"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg></a>
+              </div>
+              <video class="preview__video" muted loop playsinline preload="none" width="960" height="600" poster="assets/previews/scriptovate.webp" src="assets/previews/scriptovate.mp4" aria-label="Silent screen recording of the Scriptovate website"></video>
+            </div>
           </div>
           <h4>Scriptovate &mdash; AI Screenwriting Studio</h4>
           <p>Browser-based, all-in-one screenwriting studio that takes scripts from first draft to production pitch: industry-standard editor, AI storyboarding, full-cast audio table reads, and script analysis.</p>
           <div class="tags"><span>AI Storyboards</span><span>Audio Table Reads</span><span>Script Analysis</span><span>Collaboration</span></div>
         </div>
 
-        <div class="project-card slide-in">
-          <div class="project-card__head">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="folder-icon"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"/></svg>
-            <a href="https://shop.pharmaplus.co.ke/" target="_blank" rel="noopener" class="external-link" aria-label="Visit">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
-            </a>
+        <div class="project-card slide-in" style="--glow:#1f9d4d">
+          <div class="preview">
+            <div class="preview__window">
+              <div class="preview__bar">
+                <span class="dot dot--red"></span><span class="dot dot--yellow"></span><span class="dot dot--green"></span>
+                <span class="preview__url">shop.pharmaplus.co.ke</span>
+                <button type="button" class="preview__toggle" aria-label="Play PharmaPlus preview"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="icon-pause" d="M7 5h3v14H7zM14 5h3v14h-3z"/><path class="icon-play" d="M8 5l11 7-11 7z"/></svg></button>
+                <a href="https://shop.pharmaplus.co.ke/" target="_blank" rel="noopener" class="external-link" aria-label="Visit PharmaPlus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg></a>
+              </div>
+              <video class="preview__video" muted loop playsinline preload="none" width="960" height="600" poster="assets/previews/pharmaplus.webp" src="assets/previews/pharmaplus.mp4" aria-label="Silent screen recording of the PharmaPlus website"></video>
+            </div>
           </div>
           <h4>PharmaPlus &mdash; Healthcare E-Commerce</h4>
           <p>Digital healthcare marketplace for Kenya with M-Pesa payments, geolocation delivery, and real-time tracking.</p>
           <div class="tags"><span>Next.js</span><span>FastAPI</span><span>M-Pesa</span><span>Geolocation</span></div>
         </div>
 
-        <div class="project-card slide-in">
-          <div class="project-card__head">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="folder-icon"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"/></svg>
-            <a href="https://computer-deconstructed.vercel.app/" target="_blank" rel="noopener" class="external-link" aria-label="Visit">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
-            </a>
+        <div class="project-card slide-in" style="--glow:#2f9bff">
+          <div class="preview">
+            <div class="preview__window">
+              <div class="preview__bar">
+                <span class="dot dot--red"></span><span class="dot dot--yellow"></span><span class="dot dot--green"></span>
+                <span class="preview__url">computer-deconstructed.vercel.app</span>
+                <button type="button" class="preview__toggle" aria-label="Play Computer Deconstructed preview"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="icon-pause" d="M7 5h3v14H7zM14 5h3v14h-3z"/><path class="icon-play" d="M8 5l11 7-11 7z"/></svg></button>
+                <a href="https://computer-deconstructed.vercel.app/" target="_blank" rel="noopener" class="external-link" aria-label="Visit Computer Deconstructed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg></a>
+              </div>
+              <video class="preview__video" muted loop playsinline preload="none" width="960" height="600" poster="assets/previews/deconstructed.webp" src="assets/previews/deconstructed.mp4" aria-label="Silent screen recording of the Computer Deconstructed website"></video>
+            </div>
           </div>
           <h4>Computer Deconstructed &mdash; Hardware Education</h4>
           <p>Interactive hardware education from silicon up. 16 chapters. 67+ hand-coded SVG illustrations. Zero frameworks. Vanilla JS all the way down.</p>
           <div class="tags"><span>Vanilla JS</span><span>SVG</span><span>CSS</span><span>Education</span></div>
         </div>
 
-        <div class="project-card slide-in">
-          <div class="project-card__head">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="folder-icon"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"/></svg>
-            <a href="https://wakili-web.vercel.app/" target="_blank" rel="noopener" class="external-link" aria-label="Visit">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
-            </a>
+        <div class="project-card slide-in" style="--glow:#2f8f74">
+          <div class="preview">
+            <div class="preview__window">
+              <div class="preview__bar">
+                <span class="dot dot--red"></span><span class="dot dot--yellow"></span><span class="dot dot--green"></span>
+                <span class="preview__url">wakili-web.vercel.app</span>
+                <button type="button" class="preview__toggle" aria-label="Play Verda preview"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="icon-pause" d="M7 5h3v14H7zM14 5h3v14h-3z"/><path class="icon-play" d="M8 5l11 7-11 7z"/></svg></button>
+                <a href="https://wakili-web.vercel.app/" target="_blank" rel="noopener" class="external-link" aria-label="Visit Verda"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg></a>
+              </div>
+              <video class="preview__video" muted loop playsinline preload="none" width="960" height="600" poster="assets/previews/verda.webp" src="assets/previews/verda.mp4" aria-label="Silent screen recording of the Verda website"></video>
+            </div>
           </div>
           <h4>Verda &mdash; Offline Litigation Toolkit</h4>
           <p>Offline-first Rust toolkit for human-rights lawyers: encrypted case vault, local AI drafting (llama.cpp) with template-matched documents, Kenya Law precedent search, and a Tails-style bootable USB.</p>
           <div class="tags"><span>Rust</span><span>llama.cpp</span><span>egui</span><span>Offline-first</span></div>
         </div>
 
-        <div class="project-card slide-in">
-          <div class="project-card__head">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="folder-icon"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"/></svg>
-            <a href="https://inkwell-nu-ivory.vercel.app/" target="_blank" rel="noopener" class="external-link" aria-label="Visit">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
-            </a>
+        <div class="project-card slide-in" style="--glow:#2f6bff">
+          <div class="preview">
+            <div class="preview__window">
+              <div class="preview__bar">
+                <span class="dot dot--red"></span><span class="dot dot--yellow"></span><span class="dot dot--green"></span>
+                <span class="preview__url">inkwell-nu-ivory.vercel.app</span>
+                <button type="button" class="preview__toggle" aria-label="Play Inkwell preview"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="icon-pause" d="M7 5h3v14H7zM14 5h3v14h-3z"/><path class="icon-play" d="M8 5l11 7-11 7z"/></svg></button>
+                <a href="https://inkwell-nu-ivory.vercel.app/" target="_blank" rel="noopener" class="external-link" aria-label="Visit Inkwell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg></a>
+              </div>
+              <video class="preview__video" muted loop playsinline preload="none" width="960" height="600" poster="assets/previews/inkwell.webp" src="assets/previews/inkwell.mp4" aria-label="Silent screen recording of the Inkwell website"></video>
+            </div>
           </div>
           <h4>Inkwell &mdash; AI Document Generation</h4>
           <p>Multi-agent AI platform automating professional document creation with five specialized agents.</p>
           <div class="tags"><span>Next.js</span><span>LangChain</span><span>Multi-Agent</span><span>SEO</span></div>
         </div>
 
-        <div class="project-card slide-in">
-          <div class="project-card__head">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="folder-icon"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"/></svg>
-            <a href="https://sifta-xi.vercel.app/" target="_blank" rel="noopener" class="external-link" aria-label="Visit">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
-            </a>
+        <div class="project-card slide-in" style="--glow:#f0a429">
+          <div class="preview">
+            <div class="preview__window">
+              <div class="preview__bar">
+                <span class="dot dot--red"></span><span class="dot dot--yellow"></span><span class="dot dot--green"></span>
+                <span class="preview__url">sifta-xi.vercel.app</span>
+                <button type="button" class="preview__toggle" aria-label="Play Sifta preview"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="icon-pause" d="M7 5h3v14H7zM14 5h3v14h-3z"/><path class="icon-play" d="M8 5l11 7-11 7z"/></svg></button>
+                <a href="https://sifta-xi.vercel.app/" target="_blank" rel="noopener" class="external-link" aria-label="Visit Sifta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg></a>
+              </div>
+              <video class="preview__video" muted loop playsinline preload="none" width="960" height="600" poster="assets/previews/sifta.webp" src="assets/previews/sifta.mp4" aria-label="Silent screen recording of the Sifta website"></video>
+            </div>
           </div>
           <h4>Sifta &mdash; Edge-AI Crop Grading</h4>
           <p>Offline-first vision platform for real-time crop grading and defect detection: on-device inference, dataset labeling and model training, and a multi-site analytics dashboard.</p>
           <div class="tags"><span>React</span><span>ONNX Runtime</span><span>Hono</span><span>Offline-first</span></div>
         </div>
 
-        <div class="project-card slide-in">
-          <div class="project-card__head">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="folder-icon"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"/></svg>
-            <a href="https://kakamotors.vercel.app/" target="_blank" rel="noopener" class="external-link" aria-label="Visit">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
-            </a>
+        <div class="project-card slide-in" style="--glow:#f0592a">
+          <div class="preview">
+            <div class="preview__window">
+              <div class="preview__bar">
+                <span class="dot dot--red"></span><span class="dot dot--yellow"></span><span class="dot dot--green"></span>
+                <span class="preview__url">kakamotors.vercel.app</span>
+                <button type="button" class="preview__toggle" aria-label="Play KakaMotors preview"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="icon-pause" d="M7 5h3v14H7zM14 5h3v14h-3z"/><path class="icon-play" d="M8 5l11 7-11 7z"/></svg></button>
+                <a href="https://kakamotors.vercel.app/" target="_blank" rel="noopener" class="external-link" aria-label="Visit KakaMotors"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg></a>
+              </div>
+              <video class="preview__video" muted loop playsinline preload="none" width="960" height="600" poster="assets/previews/kakamotors.webp" src="assets/previews/kakamotors.mp4" aria-label="Silent screen recording of the KakaMotors website"></video>
+            </div>
           </div>
           <h4>KakaMotors &mdash; Car Marketplace</h4>
           <p>Kenyan car marketplace for used and brand new cars with faceted search, a dealer dashboard with leads and analytics, and an admin moderation console with RBAC and multi-tenant access.</p>
