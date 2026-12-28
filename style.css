@@ -343,12 +343,12 @@ code { color: var(--text); }
 
 /* ─── TIMELINE ─── */
 .timeline { position: relative; padding-left: 32px; }
-.timeline::before {
-  content: ''; position: absolute; left: 7px; top: 8px; bottom: 8px;
+.tl-item { position: relative; margin-bottom: 40px; }
+/* -46px spans the 40px item gap plus the next dot's 6px offset */
+.tl-item:not(.tl-item--group):not(:last-child)::before {
+  content: ''; position: absolute; left: -25px; top: 21px; bottom: -46px;
   width: 1px; background: var(--border);
 }
-
-.tl-item { position: relative; margin-bottom: 40px; }
 .tl-dot {
   position: absolute; left: -32px; top: 6px;
   width: 15px; height: 15px; border-radius: 50%;
@@ -371,17 +371,36 @@ code { color: var(--text); }
 .tl-company { font-size: 14px; color: var(--text-dim); display: block; margin-bottom: 10px; }
 .tl-content p { font-size: 14px; color: var(--text-dim); line-height: 1.7; }
 
-.tl-roles { list-style: none; margin: 16px 0 0; padding: 0; }
+/* The rail leaves the company dot, bends into the first role, and rejoins after the last */
+.tl-head { position: relative; padding-bottom: 16px; }
+.tl-head .tl-company { margin-bottom: 0; }
+.tl-head::before {
+  content: ''; position: absolute; left: -25px; top: 21px; bottom: 14px;
+  width: 1px; background: var(--border);
+}
+.tl-roles { position: relative; list-style: none; margin: 0; padding: 0; }
+.tl-roles::before {
+  content: ''; position: absolute; left: -25px; top: -14px;
+  width: 25px; height: 24px;
+  border: solid var(--border); border-width: 0 0 1px 1px;
+  border-bottom-left-radius: 16px;
+}
 .tl-role { position: relative; padding: 0 0 24px 24px; }
 .tl-role:last-child { padding-bottom: 0; }
 .tl-role::before {
   content: ''; position: absolute; left: 0; top: 5px;
   width: 9px; height: 9px; border-radius: 50%;
-  background: var(--text-dim);
+  background: var(--accent);
 }
 .tl-role:not(:last-child)::after {
-  content: ''; position: absolute; left: 4px; top: 20px; bottom: 1px;
+  content: ''; position: absolute; left: 4px; top: 14px; bottom: -5px;
   width: 1px; background: var(--border);
+}
+.tl-item--group:not(:last-child) .tl-role:last-child::after {
+  content: ''; position: absolute; left: -25px; top: 9px; bottom: -46px;
+  width: 25px;
+  border: solid var(--border); border-width: 1px 0 0 1px;
+  border-top-left-radius: 16px;
 }
 .tl-role h5 {
   font-family: var(--mono); font-size: 15px; font-weight: 600;
