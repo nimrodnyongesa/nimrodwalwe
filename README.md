@@ -82,7 +82,7 @@ portfolio-v2/
 | **About** | Bio + terminal widget rendering `cat about.json` with syntax highlighting |
 | **Skills** | 6 category cards matching GitHub README layout — AI, Backend, Frontend, DevOps, Data, Systems |
 | **Projects** | Featured spotlight (Replay) + project card grid |
-| **Experience** | Timeline with 4 roles + education |
+| **Experience** | Timeline with 7 roles + education |
 | **Contact** | Email CTA, contact info, social links |
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" alt="line" width="100%">
