@@ -39,6 +39,7 @@ Designed to mirror the aesthetic of a GitHub dark-mode profile: `#0D1117` backgr
 - Typing animation cycling through roles
 - Scroll-triggered reveal animations
 - Hover-lift cards with blue glow effect
+- Looping project previews in tilted browser windows that straighten on hover
 - Gradient aqua dividers between sections
 
 </td>
@@ -68,7 +69,8 @@ portfolio-v2/
 ├── style.css        # Complete stylesheet — dark theme, responsive,
 │                    #   animations, all component styles
 ├── script.js        # Typing effect, scroll observer, canvas grid,
-│                    #   mobile menu, active nav tracking
+│                    #   mobile menu, active nav tracking, preview playback
+├── assets/previews/ # Per-project screen recording (.mp4) + poster (.webp)
 └── README.md
 ```
 

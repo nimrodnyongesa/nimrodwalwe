@@ -151,3 +151,42 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
     }
   });
 });
+
+/* ─── PROJECT PREVIEWS ─── */
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const stoppedByUser = new WeakSet();
+
+const previewObserver = new IntersectionObserver(entries => {
+  entries.forEach(({ target: video, isIntersecting }) => {
+    if (!isIntersecting) video.pause();
+    // Browsers may refuse autoplay (e.g. low-power mode); the poster and play button remain
+    else if (!stoppedByUser.has(video)) video.play().catch(() => {});
+  });
+}, { threshold: 0.35 });
+
+document.querySelectorAll('.preview').forEach(preview => {
+  const video = preview.querySelector('.preview__video');
+  const toggle = preview.querySelector('.preview__toggle');
+  const playLabel = toggle.getAttribute('aria-label');
+
+  const syncToggle = () => {
+    toggle.classList.toggle('is-playing', !video.paused);
+    toggle.setAttribute('aria-label', video.paused ? playLabel : playLabel.replace('Play', 'Pause'));
+  };
+  video.addEventListener('play', syncToggle);
+  video.addEventListener('pause', syncToggle);
+
+  // WCAG 2.2.2: looping motion needs a way to stop it that scrolling doesn't undo
+  toggle.addEventListener('click', () => {
+    if (video.paused) {
+      stoppedByUser.delete(video);
+      video.play().catch(() => {});
+    } else {
+      stoppedByUser.add(video);
+      video.pause();
+    }
+  });
+
+  if (reducedMotion) stoppedByUser.add(video);
+  previewObserver.observe(video);
+});
